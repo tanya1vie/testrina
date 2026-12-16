@@ -16,7 +16,7 @@ document.addEventListener("DOMContentLoaded", () => {
       name: "Industrial Design",
       color: "#335b93ff",
       href: "industrial-design.html",
-      ringText: "objects · fabrication · products · assemblies",
+      ringText: "objects · fabrication · products",
       ringOffset: 0.25 // right
     },
     {

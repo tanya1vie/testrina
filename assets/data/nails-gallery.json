@@ -1,14 +1,92 @@
 {
-  "generated_at": "2026-11-24T20:18:03.106Z",
+  "generated_at": "2026-12-16T17:47:25.912Z",
   "sets": [
+    {
+      "id": "41",
+      "folder": "Ferrari",
+      "name": "Ferrari",
+      "size": "S",
+      "shape": "Short Coffin",
+      "collection": "F1",
+      "client": "",
+      "instagram_url": "https://www.instagram.com/reel/De82yI-MW4c/?utm_source=ig_web_copy_link&vrfl=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
+      "caption": "🏎️ Lights out and nails out for Ferrari! 🏁\n\nBrought this hand-painted Ferrari nail set to the Austin Grand Prix at COTA, with one hand inspired by @charles_leclerc and the other by @lewishamilton. After Charles raced his way to 2nd, these nails feel especially lucky!",
+      "cover": "Images/Nails/Ferrari/cover.png",
+      "media": [
+        {
+          "type": "image",
+          "src": "Images/Nails/Ferrari/cover.png",
+          "name": "cover.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Ferrari/Ferrari%201.png",
+          "name": "Ferrari 1.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Ferrari/Ferrari%202.png",
+          "name": "Ferrari 2.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Ferrari/Ferrari%204.png",
+          "name": "Ferrari 4.png"
+        }
+      ]
+    },
+    {
+      "id": "40",
+      "folder": "Pumpkins",
+      "name": "Pumpkins",
+      "size": "S",
+      "shape": "",
+      "collection": "Fall Season",
+      "client": "",
+      "instagram_url": "",
+      "caption": "",
+      "cover": "Images/Nails/Pumpkins/cover.JPG",
+      "media": [
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/cover.JPG",
+          "name": "cover.JPG"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/IMG_8564.JPG",
+          "name": "IMG_8564.JPG"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/IMG_8568.JPG",
+          "name": "IMG_8568.JPG"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/IMG_8590.JPG",
+          "name": "IMG_8590.JPG"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/IMG_8637.JPG",
+          "name": "IMG_8637.JPG"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Pumpkins/IMG_8649.JPG",
+          "name": "IMG_8649.JPG"
+        }
+      ]
+    },
     {
       "id": "33",
       "folder": "Sealife",
-      "name": "Sealife",
+      "name": "Sunset Sealife",
       "size": "Custom",
       "shape": "",
       "collection": "",
-      "client": "Raluca",
+      "client": "Raluca - received",
       "instagram_url": "",
       "caption": "",
       "cover": "Images/Nails/Sealife/cover.JPG",
@@ -44,7 +122,7 @@
       "collection": "Media Inspired",
       "client": "Shengnan - received",
       "instagram_url": "https://www.instagram.com/p/DdwLDRogJ9r/",
-      "caption": "A custom set for @shengnan! As an avid @DavetheDiver player, she requested a set themed around this fishing and cooking game. \n\nFeaturing some heat-reactive glitter, this set is perfect for the summer!",
+      "caption": "🤿 A little trip to the Blue Hole! 🐠\n\n@shengnan asked me to turn Dave the Diver into a nail set, so I hand-painted little scenes from the game. Swipe for the close-up and see how many details you recognize!",
       "cover": "Images/Nails/Dave%20the%20Diver/cover.png",
       "media": [
         {
@@ -54,13 +132,23 @@
         },
         {
           "type": "image",
-          "src": "Images/Nails/Dave%20the%20Diver/dave1v2.png",
-          "name": "dave1v2.png"
+          "src": "Images/Nails/Dave%20the%20Diver/cover1.png",
+          "name": "cover1.png"
         },
         {
           "type": "image",
-          "src": "Images/Nails/Dave%20the%20Diver/Dave3alt.png",
-          "name": "Dave3alt.png"
+          "src": "Images/Nails/Dave%20the%20Diver/Dave%205.png",
+          "name": "Dave 5.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Dave%20the%20Diver/Dave%206.png",
+          "name": "Dave 6.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Dave%20the%20Diver/IMG_9561.jpeg",
+          "name": "IMG_9561.jpeg"
         },
         {
           "type": "image",
@@ -74,11 +162,11 @@
       "folder": "Everdell",
       "name": "Everdell",
       "size": "S",
-      "shape": "",
+      "shape": "Short Oval",
       "collection": "Media Inspired",
       "client": "",
       "instagram_url": "",
-      "caption": "",
+      "caption": "🌳🍓 Deep beneath the boughs of the Evertree, a bustling little woodland civilization awaits… 🐿️🍄\nInspired by Everdell, this set brings the enchanting valley to life with its cozy forest critters, tiny constructions, and an abundance of berries. Now the only question is: which card should I play next?",
       "cover": "Images/Nails/Everdell/cover.png",
       "media": [
         {
@@ -362,7 +450,7 @@
       "collection": "Museum Feature",
       "client": "",
       "instagram_url": "https://www.instagram.com/p/Da_Xw6cFfqA/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==",
-      "caption": "💐“Florals? Groundbreaking”💐 \n- Miranda Priestly \nThrowback to when this set was painted live at @mfaboston’s In Full Bloom event where florists are challenged to make arrangements inspired by the artworks. As someone who saw the processes said, “it’s art inspired by art, inspired by art!”",
+      "caption": "💐“Florals? Groundbreaking”💐  - Miranda Priestly \nThrowback to when this set was painted live at @mfaboston’s In Full Bloom event where florists are challenged to make arrangements inspired by the artworks. As someone who saw the processes said, “it’s art inspired by art, inspired by art!”",
       "cover": "Images/Nails/In%20Full%20Bloom/cover.jpg",
       "media": [
         {
@@ -489,7 +577,7 @@
       "collection": "Media Inspired",
       "client": "",
       "instagram_url": "https://www.instagram.com/p/Ddk0rZ6AAjV/?img_index=1",
-      "caption": "🗝️ “If you look the right way, you can see that the whole world is a garden.” 🌿\n—Frances Hodgson Burnett, The Secret Garden\nThis set was inspired by The Secret Garden, so it features a lock and key, as well as statues, swings, arches, and of course flowers.",
+      "caption": "🗝️ “If you look the right way, you can see that the whole world is a garden.” 🌿 —Frances Hodgson Burnett, The Secret Garden\nThis set was inspired by The Secret Garden, so it features a lock and key, as well as statues, swings, arches, and of course flowers.",
       "cover": "Images/Nails/Secret%20Garden/cover.png",
       "media": [
         {
@@ -655,7 +743,7 @@
       "name": "Citrus",
       "size": "S",
       "shape": "Short Almond",
-      "collection": "",
+      "collection": "Food",
       "client": "",
       "instagram_url": "https://www.instagram.com/p/DZyT3fqgIPV/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ==",
       "caption": "🍋 When life gives you lemons….. wear them! 🍋💁‍♀️\nJust a fun juicy set for the summer!",
@@ -800,40 +888,6 @@
       ]
     },
     {
-      "id": "Ferrari",
-      "folder": "Ferrari",
-      "name": "Ferrari",
-      "size": "",
-      "shape": "",
-      "collection": "",
-      "client": "",
-      "instagram_url": "",
-      "caption": "",
-      "cover": "Images/Nails/Ferrari/cover.png",
-      "media": [
-        {
-          "type": "image",
-          "src": "Images/Nails/Ferrari/cover.png",
-          "name": "cover.png"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Ferrari/Ferrari%201.png",
-          "name": "Ferrari 1.png"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Ferrari/Ferrari%202.png",
-          "name": "Ferrari 2.png"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Ferrari/Ferrari%204.png",
-          "name": "Ferrari 4.png"
-        }
-      ]
-    },
-    {
       "id": "Huntington Gardens",
       "folder": "Huntington Gardens",
       "name": "Huntington Gardens",
@@ -874,50 +928,6 @@
           "type": "image",
           "src": "Images/Nails/Huntington%20Gardens/IMG_8312.jpeg",
           "name": "IMG_8312.jpeg"
-        }
-      ]
-    },
-    {
-      "id": "Pumpkins",
-      "folder": "Pumpkins",
-      "name": "Pumpkins",
-      "size": "",
-      "shape": "",
-      "collection": "",
-      "client": "",
-      "instagram_url": "",
-      "caption": "",
-      "cover": "Images/Nails/Pumpkins/cover.JPG",
-      "media": [
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/cover.JPG",
-          "name": "cover.JPG"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/IMG_8564.JPG",
-          "name": "IMG_8564.JPG"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/IMG_8568.JPG",
-          "name": "IMG_8568.JPG"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/IMG_8590.JPG",
-          "name": "IMG_8590.JPG"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/IMG_8637.JPG",
-          "name": "IMG_8637.JPG"
-        },
-        {
-          "type": "image",
-          "src": "Images/Nails/Pumpkins/IMG_8649.JPG",
-          "name": "IMG_8649.JPG"
         }
       ]
     }

@@ -57,16 +57,6 @@ document.addEventListener("DOMContentLoaded", () => {
       ]
     },
     {
-      name: "rect",
-      items: [
-        { cx: 600, cy: 145, w: 240, h: 170, rx: 0, ry: 0 },
-        { cx: 590, cy: 120, w: 50, h: 300,  rx: 0, ry: 0 },
-        { cx: 400, cy: 220, w: 400, h: 400, rx: 0, ry: 0 },
-        { cx: 640, cy: 220, w: 120, h: 80,  rx: 0, ry: 0 },
-        { cx: 170, cy: 220, w: 300, h: 120, rx: 0, ry: 0 }
-      ]
-    },
-    {
       name: "pill-vertical",
       items: [
         { cx: 550, cy: 300, w: 100, h: 300, rx: 50, ry: 50 },
@@ -336,7 +326,7 @@ document.addEventListener("DOMContentLoaded", () => {
     b.stripe.setAttribute("stroke-width", b.stripeThickness);
     b.stripe.setAttribute("stroke", "#ffffff"); // all SVG lines white
 
-    // Ring path follows current shape (circle / square / pill)
+    // Ring path follows current shape (circle / pill)
     const d = buildRingPathD(cx, cy, b.w, b.h, b.rx, b.ry);
     b.ringPath.setAttribute("d", d);
 

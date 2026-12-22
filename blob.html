@@ -7,16 +7,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Blobignton | Tatiana Estrina</title>
     <link rel="stylesheet" href="assets/css/base.css">
-  <script src="assets/js/pageLoad.js"></script>
+    <script src="assets/js/pageLoad.js"></script>
     <link rel="stylesheet" href="assets/css/projectPage.css">
-  <link rel="stylesheet" href="assets/css/projectComponents.css">
+    <link rel="stylesheet" href="assets/css/projectComponents.css">
     <link rel="stylesheet" href="assets/css/cursor.css">
 
     <style>
         /* Make all <td> look like <p> */
         td {
             font-family: 'Avenir Light', sans-serif;
-            max-width: 421px;
+            max-width: 1000px;
             margin: 0 auto 29px;
             font-size: 12px;
             letter-spacing: 0.01em;
@@ -28,7 +28,7 @@
         /* Make all <th> look like <h3> */
         th {
             font-family: 'Avenir Bold', sans-serif;
-            max-width: 421px;
+            max-width: 1000px;
             margin: 0 auto 29px;
             font-size: 12px;
             letter-spacing: 0.01em;
@@ -38,12 +38,76 @@
         }
 
         table {
-            width: 60%;
+            width: 100%;
             margin: 0 auto;
             /* centers it */
             border-collapse: separate;
-            border-spacing: 0 18px;
+            border-spacing: 0 9px;
             /* <-- increase this value for more gap */
+        }
+
+        .blob-intro-grid {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 48px;
+            max-width: var(--max-content-width);
+            margin: 74px auto;
+            padding: 0 20px;
+            align-items: start;
+        }
+
+        .blob-intro-grid h2 {
+            font-size: 16px;
+            letter-spacing: .12em;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .blob-intro-grid p {
+            max-width: none;
+            margin: 0 0 16px;
+            text-align: left;
+        }
+
+        @media (max-width: 740px) {
+            .blob-intro-grid {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+        }
+
+        .blob-hardware {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 48px;
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 0 20px;
+        }
+
+        .blob-hardware-item {
+            text-align: center;
+        }
+
+        .blob-hardware-item img {
+            display: block;
+            width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin: 0 auto 20px;
+        }
+
+        .blob-hardware-item p {
+            text-align: center;
+            margin: 0 auto;
+            max-width: 230px;
+        }
+
+        @media (max-width: 650px) {
+            .blob-hardware {
+                grid-template-columns: 1fr;
+                gap: 36px;
+            }
         }
     </style>
 </head>
@@ -84,10 +148,11 @@
 
         <section class="black-section">
             <div class="two-col">
-                <img src="Images/Blob/face.png"
-                    alt="Drawing of the Marché du Pont proposal on the Expo Express bridge remnant" width="600">
+                <img src="Images/Blob/face.png" alt="Face of the Blob" width="600">
                 <div class="two-col-text">
-                    <p><br><br> widg·et <br>
+                    <br><br> <br><br><br><br>
+                    <h2>widg·et</h2>
+                    <p><br>
                         /ˈwijət/<br><br>
                         noun<br>
                         plural noun: widgets<br>
@@ -104,13 +169,8 @@
             </div>
 
             <div class="project-image-pair">
-                <img src="Images/Blob/necklace.png" alt="thneed">
-                <img src="Images/Blob/bracelet.png" alt="gumby">
-            </div>
-
-            <div class="project-image-pair">
-                <img src="Images/Blob/timer.gif" alt="thneed">
-                <img src="Images/Blob/bracelet.png" alt="gumby">
+                <img src="Images/Blob/necklace.png" alt="Necklace-Shape Configuration">
+                <img src="Images/Blob/bracelet.png" alt="Bracelet-Shape Configuration">
             </div>
 
             <div class="video-wrapper" id="seeSawVideo">
@@ -121,147 +181,106 @@
                 </iframe>
             </div>
         </section>
-        <p>
-            <br><br> After a second thought, It seems like working on just the 'phone' portion of the project is rather
-            limiting, and nonsensical
-            as a phone made of a paper-like material would effectivly be equivalent to one made of glass, even if more
-            materially accessible. I went back
-            to the drawing board to determine what about the phone was most interesting to me. I felt that it was
-            actually the idea of the 'widget', a collection
-            of various functionalities that a phone brings - like the timers, the msuic players, calculators, etc.
-        </p>
-        <p>
-            <br><br> Perhaps what would be more interesting is to take some of these digital widgets,
-            which currently live in our phones and turn them into
-            physical gadgets, which can work together to form a folio of lightweight and compact widgets
-            (ideally even flat) that can be carried around and
-            interacted with anywhere, anytime. <br><br> I came accross
-            <a href="https://www.kickstarter.com/projects/551648271/papier-machine-vol0-the-interactive-electronic-pap?ref=pl979s&amp;token=97c680b6"
-                class="ex1">this</a>
-            project by french designers that created paper electronic toys and was very intruiged by
-            their approach with the interaction between the
-            electronics, paper, and the user. I also really liked how the batteries they were using were
-            similarly lightweight and flat, which might serve as useful
-            power source ideas for my project.
-        </p>
+
+
+<br><Br>
+        <img src="Images/Blob/idea process.png" alt="Face of the Blob">
+
+        <section class="blob-intro-grid">
+            <div>
+                <h2>From Phone to Paper</h2>
+
+                <p>
+                    I began by imagining a phone made of paper. While paper
+                    might be more accessible than glass, changing the material
+                    did little to change how I would use the phone. What
+                    interested me most was the collection of little tools
+                    inside it. Could I take the timer, music player and
+                    calculator off the screen?
+                </p>
+
+                <p>
+                    My first idea was a folio of lightweight paper gadgets.
+                    Each would serve an individual purpose, with the potential
+                    to combine into more complex tools.
+                </p>
+
+                <p>
+                    The French designers behind
+                    <a href="https://www.kickstarter.com/projects/551648271/papier-machine-vol0-the-interactive-electronic-pap"
+                        class="text-link" target="_blank">
+                        Papier Machine</a>
+                    explored a similar relationship between paper, electronics
+                    and interaction. Their use of thin, lightweight batteries
+                    offered a particularly interesting precedent.
+                </p>
+            </div>
+
+            <div>
+                <h2>One Object, Many Shapes</h2>
+
+                <p>
+                    A casting assignment introduced another possibility.
+                    Instead of carrying a collection of paper widgets, could
+                    a single silicone object bend and morph into different
+                    tools?
+                </p>
+
+                <p>
+                    I began referring to the concept as a “Gumby Thneed,”
+                    combining the flexibility of the familiar green character
+                    with the invention from <em>The Lorax</em> that could be
+                    anything and everything people needed.
+                </p>
+
+                <p>
+                    What if connecting two limbs completed a circuit?
+                    The same limb could activate an entirely different
+                    function depending on which other limb it touched.
+                </p>
+            </div>
+
+            <div>
+                <h2>Possible Shapes and Functions</h2>
+
+                <p>
+                    To explore the feasibility of this approach, I looked
+                    into
+                    <a href="https://www.instructables.com/Silicone-Devices/" class="text-link" target="_blank">
+                        embedding circuits in stretchy silicone</a>.
+                    This precedent integrated inputs, outputs and power
+                    directly into a flexible silicone sheet.
+                </p>
+
+                <p>
+                    Each circuit was etched into a baseplate, populated with
+                    components and cast in silicone before introducing the
+                    next layer. My challenge was to translate this process
+                    into a three-dimensional form.
+                </p>
+
+                <p>
+                    I began mapping potential widget functions to the physical
+                    configurations they might require, considering the
+                    hardware, interaction and feasibility of each proposal.
+                </p>
+            </div>
+
+
+        </section>
+
+
+        <img src="Images/Blob/blob concept.png" alt="Face of the Blob">
+        <img src="Images/Blob/l.jpg" width="800" alt="Early concept sketches for the Blob wearable device">
+
+
         <br><br>
-        <p>
-            <br><br> Up until now I'm been esspeically interested in paper electronics, however
-            after the assignment in Week 6 with casting,
-            I discovered a new possibility: silicone. Perhaps rather than having a collection of
-            paper items that can connect together to make different widgets,
-            my project could be one silicone object that bends and morphs to make different
-            widgets!
-            <br><br>
-            I think this train of thought is the most interesting to me, as it becomes a very
-            playful and do wad of an object where the fabrication and electronics
-            need to work in harmony. I have begun to think of the idea as a 'gumby thneed',
-            referring to the sticky silicone green man and the product from the Lorax
-            that could famously 'be anything and everything people need'.
-            <br><br>
-            I am really interested in the idea that the different functionalities emerge when
-            different limbs on the object touch, forming a complete circut.
-            Perhaps the same limb can even lead to different functionalities depending on the
-            other limb it is connected to.
-
-            <br><br> I began looking at if this is at all feasable, and it seems like
-            there are some precedents. First I found this site which describes
-            <a href="https://www.instructables.com/Silicone-Devices/" class="ex1">making
-                embedded circuts into stretchy silicone</a>, where they embedded all of
-            the inputs,
-            outputs, and power into silicone and show a diversive of projects that use
-            this system. In order to atcheive the different functions this example used
-            different layers to seperate the circuts.
-            Each layer was cut or etched into a baseplate, stuffed, then cast in
-            silicone before moving onto the next layer. However this example features an
-            entriely flat silicone peice.
-
-            <br><br> A next step that I looked at was brainstorming some possible
-            widget functionalities, and corresponding 'positions' or 'emerging
-            geometries' can can occur.
-            Here is a non-exhaustive list of the ideas:
-
-            <br><br>
-        <table>
-            <tbody>
-                <tr>
-                    <th>Functionality</th>
-                    <th>Posible Physical Position</th>
-                    <th>Priority to Implement (on a 1-3 Scale)</th>
-                    <th>Required Hardware Overview</th>
-                </tr>
-                <tr>
-                    <th>Clock</th>
-                    <td>Wrist-sized object so it can potentially be worn as a
-                        watch?<br></td>
-                    <td>1</td>
-                    <td>Array of 60 LED lights/embedded screen? <br>
-                        alternitavly, 12 LEDs in a circle <br>
-                        <a href="https://blog.arduino.cc/2016/09/20/pixie-is-an-arduino-based-neopixel-watch/"
-                            class="ex1">such as here</a>
-                    </td>
-                </tr>
-                <tr>
-                    <th>Timer</th>
-                    <td>Any</td>
-                    <td>3</td>
-                    <td>Lights of any number to show time drcreasing (at least
-                        3) and a vibration to indicate time has run out. Also
-                        touch inputs to set the amount of time for timer.</td>
-                </tr>
-                <tr>
-                    <th>Digital Pet</th>
-                    <td>Any</td>
-                    <td>3</td>
-                    <td>Eyes and Smile with lights, feeding and playing with it,
-                        haptic feedback.</td>
-                </tr>
-                <tr>
-                    <th>Game</th>
-                    <td>Any</td>
-                    <td>3</td>
-                    <td>Could fit into the components of other functions if it
-                        has some sort of inputs and outputs.</td>
-                </tr>
-                <tr>
-                    <th>Magic Eight Ball</th>
-                    <td>Any</td>
-                    <td>3</td>
-                    <td>LED light array to convay message, touch inputs of some
-                        sort</td>
-                </tr>
-                <tr>
-                    <th>
-                        Decorative Pattern
-                    </th>
-                    <td>
-                        Necklace organization
-                    </td>
-                    <td>2</td>
-                    <td>LED light array to display digital decorative geometry,
-                        music visualizer.</td>
-                </tr>
-                <tr>
-                    <th>Weather Forecast</th>
-                    <td>Any</td>
-                    <td>2</td>
-                    <td>LED light array to display the weather</td>
-                </tr>
-            </tbody>
-        </table>
-        </p>
-        
-        <div class="project-image-pair">
-            <img src="Images/Blob/l.jpg" width="800" alt="Early concept sketches for the Blob wearable device">
-            <img src="Images/Blob/400207025_1846442339128335_6539734190168272184_n.jpg" class="color" alt="Flexible Blob prototype worn around a wrist">
-            
-        </div>
-<br><br>
         <h2> Hardware Electronics</h2>
         <br><br>
         <div class="project-image-pair">
-            <img src="Images/Blob/sketch2.jpg" alt="layers of circut" class="color">
-            <img src="Images/Blob/387472132_313239948271738_6631508175613630389_n.jpg" class="color" alt="Blob silicone prototype with embedded electronics">
+            <img src="Images/Blob/400207025_1846442339128335_6539734190168272184_n.jpg" alt="Hardware Placement Plan" class="color">
+            <img src="Images/Blob/387472132_313239948271738_6631508175613630389_n.jpg" class="color"
+                alt="Cental Head Layout with PCB and Output">
         </div>
         <br><br>
         <table>
@@ -331,29 +350,36 @@
         </p>
 
         <br><br><br>
-        <div class="image-container">
-            <img src="Images/Blob/rgblight.jpg" alt="layers of circut">
-            <p>I purchased these lights <a
-                    href="https://www.amazon.com/dp/B01DC0J0WS?_encoding=UTF8&amp;psc=1&amp;ref_=cm_sw_r_ud_dp_9Y99KF6BJJY8A4CRZBYT"
-                    class="ex1"> here</a>, which have built in circuts
-                and can be condtrolled in bulk yet are individually
-                accessible.</p>
-        </div>
-        <br><br>
-        <div class="image-container">
-            <img src="Images/Blob/speaker.jpg" alt="final circut">
-            <div>I also got this speaker <a
-                    href="https://www.amazon.com/dp/B0BXKLY572?_encoding=UTF8&amp;psc=1&amp;ref_=cm_sw_r_ud_dp_H19FBYWRN5NZJ69QHWJ2"
-                    class="ex1"> here</a>, which will only use one of
-                the XIAO pins for the output.</div>
-        </div>
-        <br><br>
-        <div class="image-container">
-            <img src="Images/Blob/wifi.jpg" alt="final circut">
-            <div>I aquired this wifi module <a
-                    href="https://www.amazon.com/dp/B010N1ROQS?ref_=cm_sw_r_ud_dp_9GESC142YBPDS2SVDBW6" class="ex1">
-                    here</a>, which will connect tot he
-                time and weather and such.</div>
+        <div class="blob-hardware">
+
+            <div class="blob-hardware-item">
+                <img src="Images/Blob/rgblight.jpg" alt="RGB LEDs">
+                <p>
+                    These <a href="https://www.amazon.com/dp/B01DC0J0WS" class="text-link">RGB LEDs</a> have integrated
+                    circuits
+                    that allow them to be controlled collectively
+                    or individually.
+                </p>
+            </div>
+
+            <div class="blob-hardware-item">
+                <img src="Images/Blob/speaker.jpg" alt="Miniature speaker">
+                <p>
+                    This <a href="https://www.amazon.com/dp/B0BXKLY572" class="text-link">speaker</a> provides audio feedback
+                    while requiring only one output pin on the XIAO
+                    microcontroller.
+                </p>
+            </div>
+
+            <div class="blob-hardware-item">
+                <img src="Images/Blob/wifi.jpg" alt="Wi-Fi module">
+                <p>
+                    This <a href="https://www.amazon.com/dp/B010N1ROQS" class="text-link">Wi-Fi module</a> enables access to
+                    real-time information, including the current
+                    time and weather forecast.
+                </p>
+            </div>
+
         </div>
         <br><br>
 
@@ -362,7 +388,8 @@
             <h2> PCB Design and Fabrication</h2>
             <br><br>
             <center>
-                <img src="Images/Blob/hardware sketch.jpg" width="600" class="color" alt="Blob hardware and circuit layout sketch">
+                <img src="Images/Blob/hardware sketch.jpg" width="600" class="color"
+                    alt="Blob hardware and circuit layout sketch">
             </center>
             <div class="project-image-pair">
                 <img src="Images/Blob/PCB Try  traces-01.png" alt="layers of circut">
@@ -426,7 +453,8 @@
                 </p>
                 <br><br>
                 <center>
-                    <img class="project-image project-image--500 project-image--rotated" src="Images/Blob/IMG_4786.JPG" alt="Circuit fabrication test for the Blob prototype">
+                    <img class="project-image project-image--500 project-image--rotated" src="Images/Blob/IMG_4786.JPG"
+                        alt="Circuit fabrication test for the Blob prototype">
                 </center>
                 <br><br>
                 <div class="project-image-pair">
@@ -467,7 +495,8 @@
                     <img src="Images/Blob/mold2.PNG" alt="final circut">
                 </div>
                 <br><br>
-                <img src="Images/Blob/405095491_1507847289996610_1236464702347615379_n.jpg" width="500" alt="Molded silicone form for the Blob wearable prototype">
+                <img src="Images/Blob/405095491_1507847289996610_1236464702347615379_n.jpg" width="500"
+                    alt="Molded silicone form for the Blob wearable prototype">
                 <br><br>
                 <p>
                     <br><br> While the electronics aspect of this
@@ -543,8 +572,8 @@
             </p>
             <br><br>
             <div class="project-image-pair">
-                <img src="Images/Blob/IMG_5243-min.JPG" alt="layers of circut" class="color">
-                <img src="Images/Blob/IMG_5243-min.JPG" alt="Final circuit" class="color">
+                <img src="Images/Blob/timer.gif" alt="thneed">
+                <img src="Images/Blob/bracelet.png" alt="gumby">
             </div>
     </main>
 

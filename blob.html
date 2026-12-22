@@ -109,6 +109,64 @@
                 gap: 36px;
             }
         }
+
+        .blob-marker {
+            position: relative;
+            display: inline-block;
+        }
+
+        .blob-marker::after, .blob-pcb-picker button[aria-pressed="true"]::after {
+            content: "";
+            position: absolute;
+            left: -2%;
+            width: 104%;
+            bottom: -5px;
+            height: 5px;
+            background: var(--ink, #ff4147);
+            transform: rotate(-1deg);
+            clip-path: polygon(0 36%, 45% 8%, 98% 0, 100% 60%, 3% 100%);
+        }
+
+        .project-title .blob-marker::after { height: 9px; }
+        .blob-pcb { max-width: 900px; margin: 36px auto; }
+        .blob-pcb-pair:not([hidden]) {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 12px;
+        }
+        .blob-pcb-pair[hidden] { display: none; }
+        .blob-pcb-pair img {
+            width: 100%;
+            height: clamp(155px, 38vw, 350px);
+            object-fit: contain;
+        }
+        .blob-pcb-pair img:first-child { background: black; }
+        .blob-pcb-picker {
+            display: grid;
+            grid-template-columns: repeat(6, minmax(0, 1fr));
+            gap: clamp(4px, 1vw, 12px);
+            margin: 18px auto 0;
+            max-width: 800px;
+        }
+        .blob-pcb-picker button {
+            position: relative;
+            background: transparent;
+            color: inherit;
+            border: 0;
+            padding: 0;
+            font: inherit;
+            font-size: 13px;
+            cursor: pointer;
+        }
+        .blob-pcb-picker button[aria-pressed="true"]::after { left: 30%; width: 40%; }
+        .blob-pcb-picker img {
+            display: block;
+            width: 100%;
+            height: clamp(42px, 7vw, 72px);
+            margin-bottom: 6px;
+            object-fit: cover;
+        }
+        .blob-pcb-picker button[aria-pressed="false"]:not(:hover):not(:focus) img { opacity: .55; }
     </style>
 </head>
 
@@ -118,7 +176,7 @@
     <main class="main">
         <div class="project-header">
             <p class="project-year">2023</p>
-            <h1 class="project-title">BLOBIGNTON</h1>
+            <h1 class="project-title"><span class="blob-marker" style="--ink: #ffcc16">BLOBIGNTON</span></h1>
             <p class="project-subtitle">something that can be (almost) everything</p>
             <p class="project-description">
             <p>What if a singular object, that is both amorphic and shapely, could be a friendly widget of many kinds?
@@ -128,7 +186,7 @@
         <div class="content-wrapper">
             <div class="project-details">
                 <div class="detail-column">
-                    <h2 class="detail-title">CONTEXT</h2>
+                    <h2 class="detail-title"><span class="blob-marker" style="--ink: #1777ed">CONTEXT</span></h2>
                     <p> <a class="text-link"
                             href="https://fab.cba.mit.edu/classes/863.23/Architecture/people/Tatiana/index.html"
                             target="_blank" rel="noopener noreferrer">
@@ -136,11 +194,11 @@
                         </a></p>
                 </div>
                 <div class="detail-column">
-                    <h2 class="detail-title">SOFTWARE</h2>
+                    <h2 class="detail-title"><span class="blob-marker" style="--ink: #24bc69">SOFTWARE</span></h2>
                     <p>3D printing, Illustrator, Photoshop, Rhino, KiCAD, Sillicon casting, CNCing, Sauldering</p>
                 </div>
                 <div class="detail-column">
-                    <h2 class="detail-title">SUPERVISORS</h2>
+                    <h2 class="detail-title"><span class="blob-marker" style="--ink: #ff4147">SUPERVISORS</span></h2>
                     <p>Neil Gershenfeld</p>
                 </div>
             </div>
@@ -391,35 +449,56 @@
                 <img src="Images/Blob/hardware sketch.jpg" width="600" class="color"
                     alt="Blob hardware and circuit layout sketch">
             </center>
-            <div class="project-image-pair">
-                <img src="Images/Blob/PCB Try  traces-01.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4783.JPG" alt="final circut">
-            </div>
-            <br><br>
-            <div class="project-image-pair">
-                <img src="Images/Blob/PCB try 2-01.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4784.JPG" alt="final circut">
-            </div>
-            <br><br>
-            <div class="project-image-pair">
-                <img src="Images/Blob/PCB try 3 traces-01.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4802.JPG" alt="final circut">
-            </div>
-            <br><br>
-            <div class="project-image-pair">
-                <img src="Images/Blob/traces 1-01.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4871.JPG" alt="final circut">
-            </div>
-            <br><br>
-            <div class="project-image-pair">
-                <img src="Images/Blob/traces 2-01.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4874.JPG" alt="final circut">
-            </div>
-            <br><br>
-            <div class="project-image-pair">
-                <img src="Images/Blob/traces 3.png" alt="layers of circut">
-                <img src="Images/Blob/IMG_4887.JPG" alt="final circut">
-            </div>
+            <section class="blob-pcb" aria-label="PCB iterations">
+                <div class="blob-pcb-pair">
+                    <img src="Images/Blob/traces 3.png" alt="PCB 6 trace layout">
+                    <img src="Images/Blob/IMG_4887.JPG" alt="PCB 6 milled board">
+                </div>
+                <div class="blob-pcb-pair" hidden>
+                    <img src="Images/Blob/traces 2-01.png" alt="PCB 5 trace layout">
+                    <img src="Images/Blob/IMG_4874.JPG" alt="PCB 5 milled board">
+                </div>
+                <div class="blob-pcb-pair" hidden>
+                    <img src="Images/Blob/traces 1-01.png" alt="PCB 4 trace layout">
+                    <img src="Images/Blob/IMG_4871.JPG" alt="PCB 4 milled board">
+                </div>
+                <div class="blob-pcb-pair" hidden>
+                    <img src="Images/Blob/PCB try 3 traces-01.png" alt="PCB 3 trace layout">
+                    <img src="Images/Blob/IMG_4802.JPG" alt="PCB 3 milled board">
+                </div>
+                <div class="blob-pcb-pair" hidden>
+                    <img src="Images/Blob/PCB try 2-01.png" alt="PCB 2 trace layout">
+                    <img src="Images/Blob/IMG_4784.JPG" alt="PCB 2 milled board">
+                </div>
+                <div class="blob-pcb-pair" hidden>
+                    <img src="Images/Blob/PCB Try  traces-01.png" alt="PCB 1 trace layout">
+                    <img src="Images/Blob/IMG_4783.JPG" alt="PCB 1 milled board">
+                </div>
+                <div class="blob-pcb-picker" role="group" aria-label="Choose a PCB iteration"></div>
+            </section>
+            <script>
+                (() => {
+                    const gallery = document.querySelector('.blob-pcb');
+                    const pairs = gallery.querySelectorAll('.blob-pcb-pair');
+                    const picker = gallery.querySelector('.blob-pcb-picker');
+                    pairs.forEach((pair, index) => {
+                        const button = document.createElement('button');
+                        button.type = 'button';
+                        button.setAttribute('aria-label', pair.lastElementChild.alt);
+                        button.setAttribute('aria-pressed', String(!pair.hidden));
+                        const thumbnail = pair.lastElementChild.cloneNode();
+                        thumbnail.alt = '';
+                        button.append(thumbnail, String(pairs.length - index).padStart(2, '0'));
+                        button.addEventListener('click', () => {
+                            pairs.forEach((item, i) => {
+                                item.hidden = i !== index;
+                                picker.children[i].setAttribute('aria-pressed', String(i === index));
+                            });
+                        });
+                        picker.append(button);
+                    });
+                })();
+            </script>
             <br><br>
 
 

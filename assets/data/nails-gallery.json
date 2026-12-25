@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-25T20:49:40.472Z",
+  "generated_at": "2026-12-25T23:36:54.103Z",
   "sets": [
+    {
+      "id": "46",
+      "folder": "Christmas Tree",
+      "name": "Christmas Tree",
+      "size": "S",
+      "shape": "",
+      "collection": "Holiday",
+      "client": "",
+      "instagram_url": "",
+      "caption": "",
+      "cover": "Images/Nails/Christmas%20Tree/cover.jpg",
+      "media": [
+        {
+          "type": "image",
+          "src": "Images/Nails/Christmas%20Tree/cover.jpg",
+          "name": "cover.jpg"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Christmas%20Tree/exec-0bcafad2-d4f7-414d-9aa3-dcc128206371.png",
+          "name": "exec-0bcafad2-d4f7-414d-9aa3-dcc128206371.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Christmas%20Tree/exec-4ad295df-4807-445d-a903-1b163cdcb037.png",
+          "name": "exec-4ad295df-4807-445d-a903-1b163cdcb037.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Christmas%20Tree/exec-4b237e4f-ca4c-4ed1-89e3-5d73e3e0e3c7.png",
+          "name": "exec-4b237e4f-ca4c-4ed1-89e3-5d73e3e0e3c7.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Christmas%20Tree/exec-42940b18-1e79-4514-b0a3-c94f9b850ab1.png",
+          "name": "exec-42940b18-1e79-4514-b0a3-c94f9b850ab1.png"
+        }
+      ]
+    },
     {
       "id": "41",
       "folder": "Ferrari",
@@ -257,11 +296,6 @@
           "type": "image",
           "src": "Images/Nails/Tennis/Tennis%209.jpg",
           "name": "Tennis 9.jpg"
-        },
-        {
-          "type": "video",
-          "src": "Images/Nails/Tennis/0829%20(1)(1).mov",
-          "name": "0829 (1)(1).mov"
         }
       ]
     },
@@ -621,11 +655,6 @@
         },
         {
           "type": "video",
-          "src": "Images/Nails/Bridgerton/Bridgerton.MP4",
-          "name": "Bridgerton.MP4"
-        },
-        {
-          "type": "video",
           "src": "Images/Nails/Bridgerton/e256ccc24cde4bceaeabd7a236a9d6c3.MOV",
           "name": "e256ccc24cde4bceaeabd7a236a9d6c3.MOV"
         }
@@ -650,6 +679,11 @@
         },
         {
           "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/cover1.jpg",
+          "name": "cover1.jpg"
+        },
+        {
+          "type": "image",
           "src": "Images/Nails/Shadow%20Figures/IMG_6448.jpg",
           "name": "IMG_6448.jpg"
         },
@@ -657,6 +691,31 @@
           "type": "image",
           "src": "Images/Nails/Shadow%20Figures/Shadow%20figures%201.jpg",
           "name": "Shadow figures 1.jpg"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/Shadow%20Figures%202.jpg",
+          "name": "Shadow Figures 2.jpg"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/Shadow%20Figures%204.png",
+          "name": "Shadow Figures 4.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/Shadow%20Figures%205.png",
+          "name": "Shadow Figures 5.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/Shadow%20Figures%207.png",
+          "name": "Shadow Figures 7.png"
+        },
+        {
+          "type": "image",
+          "src": "Images/Nails/Shadow%20Figures/Shadow%20Figures%208.png",
+          "name": "Shadow Figures 8.png"
         }
       ]
     },

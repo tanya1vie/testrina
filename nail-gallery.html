@@ -1,45 +1,44 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <link rel="icon" type="image/x-icon" href="favicon.ico">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Nail Art Gallery</title>
-  <link rel="stylesheet" href="assets/css/base.css">
-  <script src="assets/js/pageLoad.js"></script>
-  <link rel="stylesheet" href="assets/css/cursor.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mani-festations | Hand-painted press-on nails</title>
   <link rel="stylesheet" href="assets/css/nailGallery.css">
+  <script src="assets/js/nailGallery.js" defer></script>
 </head>
 <body>
-  <div id="header"></div>
-  <script>
-    fetch("header.html")
-      .then(response => response.text())
-      .then(html => {
-        document.getElementById("header").innerHTML = html;
-        const script = document.createElement("script");
-        script.src = "assets/js/headerBubbles.js";
-        document.body.appendChild(script);
-      });
-  </script>
-
-  <br><br><br><br>
-
-  <section class="nail-intro" aria-labelledby="nailGalleryTitle">
-    <h1 id="nailGalleryTitle">Nail Gallery</h1>
-    <p>Explore my custom press-on nail designs, from art-inspired sets to one-of-a-kind commissions. See more of my work on <a href="https://www.instagram.com/mani__festations/" target="_blank" rel="noopener noreferrer"><strong>Instagram</strong></a>.</p>
-  </section>
-
-  <main class="nail-gallery" id="nailGallery" aria-live="polite">
-    <p class="gallery-status">Loading nail gallery…</p>
+  <header class="brand">
+    <a href="#sets">Explore Nail Sets</a>
+    <h1><img src="assets/mani-logo.png" alt="mani-festations press on nails" width="1180" height="760"></h1>
+    <a href="#custom">Custom orders</a>
+  </header>
+  <main>
+    <div class="showcase">
+      <div class="photos">
+        <img src="Images/Nails/Fine China/cover.JPG" alt="Fine China nails">
+        <img src="Images/Nails/Red Velvet/cover.JPG" alt="Red Velvet nails">
+        <img src="Images/Nails/In Full Bloom/cover.jpg" alt="In Full Bloom nails">
+      </div>
+      <video id="nailHero" autoplay muted loop playsinline disablepictureinpicture aria-label="Hand-painted nail showcase"></video>
+    </div>
+    <div id="sets">
+      <h2>Explore Nail Sets</h2>
+      <p>Browse hand-painted press-ons and choose a set to inspire your <a href="#custom">custom order</a>.</p>
+    </div>
+    <div class="nail-gallery" id="nailGallery" aria-live="polite">
+      <p class="gallery-status">Loading nail gallery…</p>
+    </div>
   </main>
-
+  <footer id="custom">
+    <h2>Custom orders</h2>
+    <p>Have a design in mind? Send me your inspiration, preferred length and nail shape on Instagram.</p>
+    <a href="https://www.instagram.com/mani__festations/" target="_blank" rel="noopener">Message @mani__festations ↗</a>
+  </footer>
   <div class="nail-modal" id="nailModal" role="dialog" aria-modal="true" aria-labelledby="nailTitle" hidden>
     <div class="nail-modal-panel">
       <button class="nail-close" id="nailClose" type="button" aria-label="Close">&times;</button>
       <section class="nail-media-stage" id="nailMediaStage" aria-label="Nail set media">
-        <button class="nail-nav nail-prev" id="nailPrevious" type="button" aria-label="Previous media">&#8249;</button>
-        <button class="nail-nav nail-next" id="nailNext" type="button" aria-label="Next media">&#8250;</button>
         <div class="nail-dots" id="nailDots"></div>
       </section>
       <section class="nail-modal-info">
@@ -51,16 +50,19 @@
     </div>
   </div>
 
-  <div id="footer"></div>
-  <div class="custom-cursor" id="customCursor"></div>
-
-  <script src="assets/js/nailGallery.js" defer></script>
   <script>
-    fetch("footer.html")
-      .then(response => response.text())
-      .then(html => { document.getElementById("footer").innerHTML = html; });
+    const hero = document.getElementById("nailHero");
+    hero.muted = true;
+    hero.onplaying = () => { document.querySelector(".photos").hidden = true; };
+    hero.onerror = () => {
+      hero.hidden = true;
+      document.querySelector(".photos").hidden = false;
+    };
+    hero.src = "Images/Nails/banner video.mp4";
+    hero.play().catch(() => {
+      // Keep the photos visible when the browser blocks autoplay.
+      if (hero.paused) document.querySelector(".photos").hidden = false;
+    });
   </script>
-  <script src="assets/js/fadeIn.js" defer></script>
-  <script src="assets/js/cursor.js"></script>
 </body>
 </html>

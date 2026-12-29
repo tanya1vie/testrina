@@ -20,7 +20,6 @@
         <img src="Images/Nails/Red Velvet/cover.JPG" alt="Red Velvet nails">
         <img src="Images/Nails/In Full Bloom/cover.jpg" alt="In Full Bloom nails">
       </div>
-      <video id="nailHero" autoplay muted loop playsinline disablepictureinpicture aria-label="Hand-painted nail showcase"></video>
     </div>
     <div id="sets">
       <h2>Explore Nail Sets</h2>
@@ -50,19 +49,5 @@
     </div>
   </div>
 
-  <script>
-    const hero = document.getElementById("nailHero");
-    hero.muted = true;
-    hero.onplaying = () => { document.querySelector(".photos").hidden = true; };
-    hero.onerror = () => {
-      hero.hidden = true;
-      document.querySelector(".photos").hidden = false;
-    };
-    hero.src = "Images/Nails/banner video.mp4";
-    hero.play().catch(() => {
-      // Keep the photos visible when the browser blocks autoplay.
-      if (hero.paused) document.querySelector(".photos").hidden = false;
-    });
-  </script>
 </body>
 </html>
